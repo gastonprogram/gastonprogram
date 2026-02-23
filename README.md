@@ -40,7 +40,27 @@ Actualmente busco crecer profesionalmente como Backend Developer o Full Stack De
 - Operaciones CRUD
 - Bases de Datos Relacionales
 - Arquitectura MVC
+- Patrones de Diseño GRASP, SOLID
 - Diseño Modular
+
+---
+
+## 💼 Experiencia Profesional
+
+### 🎫 Software Developer (Contract) – Sistema de Gestión de Tickets  
+2026 – Actualidad
+
+Participación en el desarrollo de un sistema interno de gestión de tickets para una empresa del sector IT, orientado a optimizar el seguimiento y resolución de incidencias técnicas.
+
+Responsabilidades:
+- Desarrollo de API REST utilizando Django y Django REST Framework.
+- Modelado y gestión de base de datos relacional con PostgreSQL.
+- Implementación de lógica de negocio para gestión de tickets, estados y usuarios.
+- Integración con frontend desarrollado en React.
+- Implementación de tests para asegurar calidad y estabilidad del sistema.
+- Trabajo en entorno colaborativo con control de versiones mediante Git.
+
+Stack: Django | Django REST Framework | PostgreSQL | React | Testing | Git
 
 ---
 
@@ -70,29 +90,9 @@ Sistema en Python para administrar turnos, clientes y mascotas.
 - Organización de lógica de negocio
 
 ---
-
-## 📚 Formación
-
-🎓 Tecnicatura en Desarrollo de Software – UADE (En curso)  
-📖 CS50 – Harvard  
-📖 CS50W – Harvard  
-
----
-
-## 🌱 Actualmente aprendiendo
-
-- Mejores prácticas en diseño de APIs
-- Seguridad en aplicaciones web
-- Optimización de bases de datos
-- Clean Code y patrones de diseño
-
 ---
 
 ## 📫 Contacto
 
-📧 gaston.hirschbein@gmail.com  
-🔗 LinkedIn: (agregar enlace)
+🔗 LinkedIn: https://ar.linkedin.com/in/gast%C3%B3n-matias-hirschbein-081807276
 
----
-
-⭐ Siempre abierto a colaborar en proyectos interesantes.
