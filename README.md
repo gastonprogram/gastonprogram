@@ -1,20 +1,18 @@
 # 👋 Hola, soy Gastón Hirschbein
 
-💻 Estudiante de Desarrollo de Software en UADE  
-🚀 Enfocado en Desarrollo Backend  
+💻 Software Developer | Backend
+🎓 Estudiante de Desarrollo de Software en UADE
 📍 Buenos Aires, Argentina  
 
 ---
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de Desarrollo de Software con experiencia práctica construyendo sistemas backend y APIs REST utilizando Python y Django.
+Soy estudiante de Desarrollo de Software y actualmente me encuentro ampliando mi experiencia tanto en backend como en frontend. 
 
-Me interesa diseñar soluciones estructuradas, escalables y bien modeladas. Disfruto transformar ideas en productos funcionales y resolver problemas reales mediante software.
+Me desempeño como desarrollador de software participando en la construcción de sistemas internos para el sector IT, trabajando con tecnologías como Django, Django REST Framework, PostgreSQL y React.
 
-Participé en hackathons y desarrollé proyectos académicos y personales aplicando buenas prácticas, programación orientada a objetos y modelado de datos.
-
-Actualmente busco crecer profesionalmente como Backend Developer o Full Stack Developer.
+Me motiva aprender constantemente y desarrollar soluciones funcionales, productivas y bien estructuradas, aportando valor real a través del software.
 
 ---
 
