@@ -1,7 +1,9 @@
 # 👋 Hola, soy Gastón Hirschbein
 
 💻 Software Developer | Backend
+
 🎓 Estudiante de Desarrollo de Software en UADE
+
 📍 Buenos Aires, Argentina  
 
 ---
